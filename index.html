@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/main.css">
+    <title>PRIME</title>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="popup">
+            <div class="popup__content">
+                <div class="popup__cross">
+                    <img src="./images/icons/cross.svg" alt="">
+                </div>
+                <div class="popup__title">
+                    Готовы записаться на приём?
+                    <span class="blue">Мы уже ждём вас!</span>
+                </div>
+                <p class="popup__text">
+                    Оставьте свои контактные данные, и наш менеджер свяжется с вами в ближайшее
+                    время для уточнения деталей
+                </p>
+                <form action="" class="popup__form">
+                    <div class="popup__fields">
+                        <!-- d1b2648a-026f-4960-91e3-29a59de2e520 token -->
+                        <div class="popup__field">
+                            <label for="" class="popup__label">Имя и фамилия</label>
+                            <input type="text" class="popup__input" placeholder="Введите ваше имя и фамилию">
+                        </div>
+                        <div class="popup__field">
+                            <label for="" class="popup__label">Номер телефона</label>
+                            <input type="" class="popup__input" placeholder="Введите ваш номер телефона">
+                        </div>
+                        <div class="popup__field">
+                            <label for="" class="popup__label">Почта</label>
+                            <input type="email" class="popup__input" placeholder="Введите вашу почту">
+                        </div>
+                        <div class="popup__field">
+                            <label for="" class="popup__label">Услуга</label>
+                            <input type="text" class="popup__input" placeholder="Введите услугу">
+                            <!-- <select name="" id="" class="popup__select">
+                                <option value="" class="popup__option" disabled selected>Выберите услугу</option>
+                                <option value="" class="popup__option">Услуга 1</option>
+                                <option value="" class="popup__option">Услуга 2</option>
+                            </select> -->
+                        </div>
+                    </div>
+                    <button class="popup__button">Записаться на приём</button>
+                </form>
+            </div>
+        </div>
+        <header class="header">
+            <div class="header__container _container">
+                <div class="header__logo">
+                    <img src="./images/logo.png" alt="">
+                </div>
+                <div class="header__content">
+                    <div class="header__menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <nav class="header__nav">
+                        <ul class="header__list">
+                            <li><a href="" class="header__link link-header" id="home">Главная</a></li>
+                            <li><a href="" class="header__link link-header" id="us">Услуги</a></li>
+                            <li><a href="" class="header__link link-header" id="about">О нас</a></li>
+                            <li><a href="" class="header__link link-header" id="team">Врачи</a></li>
+                            <li><a href="" class="header__link link-header" id="contacts">Связаться с нами</a></li>
+                        </ul>
+                    </nav>
+                    <div class="header__button show-popup">
+                        <a href="" class="header__button-link">Записаться на приём</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="header__content-mobile header-mobile">
+            <nav class="header-mobile__nav">
+                <ul class="header-mobile__list">
+                    <li><a href="" class="header-mobile__link link-header" id="home">Главная</a></li>
+                    <li><a href="" class="header-mobile__link link-header" id="us">Услуги</a></li>
+                    <li><a href="" class="header-mobile__link link-header" id="about">О нас</a></li>
+                    <li><a href="" class="header-mobile__link link-header" id="team">Врачи</a></li>
+                    <li><a href="" class="header-mobile__link link-header" id="contacts">Связаться с нами</a></li>
+                </ul>
+            </nav>
+            <div class="header-mobile__button show-popup">
+                <a href="" class="header-mobile__button-link">Записаться на приём</a>
+            </div>
+        </div>
+        <main class="main">
+            <section class="home">
+                <div class="home__container _container">
+                    <div class="home__content">
+                        <h1 class="home__title split">МРТ ЭЛИТ & Prime Clinic </h1>
+                        <p class="home__text split">Это единственная сеть современных медицинских центров в Кропивницком!</p>
+                        <p class="home__subtext split">
+                            Мы объединили опыт, профессионализм и лучшее медицинское оборудование, чтобы создать мощное
+                            медицинское пространство, где пациент — в центре внимания.
+                        </p>
+                    </div>
+                    <div class="home__info swiper">
+                        <div class="swiper-wrapper">
+                            <div class="home__image swiper-slide">
+                                <img src="./images/home/home-1.png" alt="">
+                            </div>
+                            <div class="home__image swiper-slide">
+                                <img src="./images/home/home-2.png" alt="">
+                            </div>
+                            <div class="home__image swiper-slide">
+                                <img src="./images/home/home-3.png" alt="">
+                            </div>
+                        </div>
+                        <div class="home__icon">
+                            <img src="./images/icons/arrow.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="how">
+                <div class="how__container _container">
+                    <div class="how__info">
+                        <h2 class="how__title split">Как попасть на приём?</h2>
+                        <p class="how__text split">Пройдите эти простые шаги, чтобы начать лечение:</p>
+                    </div>
+                    <div class="how__content">
+                        <div class="how__item">
+                            <div class="how__icon">
+                                <img src="./images/icons/how/phone.svg" alt="">
+                            </div>
+                            <p class="how__desc">Позвоните нам и запишитесь на удобное время.</p>
+                        </div>
+                        <div class="how__item">
+                            <div class="how__icon">
+                                <img src="./images/icons/how/date.svg" alt="">
+                            </div>
+                            <p class="how__desc">Получите дату приёма и свой регистрационный номер.</p>
+                        </div>
+                        <div class="how__item">
+                            <div class="how__icon">
+                                <img src="./images/icons/how/plus.svg" alt="">
+                            </div>
+                            <p class="how__desc">Встретьтесь с врачом для консультации и дальнейших действий.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="us">
+                <div class="us__container _container">
+                    <h2 class="us__title split">Наши <span class="blue">услуги</span></h2>
+                    <div class="line"></div>
+                    <div class="us__content">
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-1.svg" alt="">
+                            </div>
+                            <div class="us__name">СКТ</div>
+                            <p class="us__text">
+                                Спиральная компьютерная томография для высокоточного трёхмерного исследования органов и
+                                тканей.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-2.svg" alt="">
+                            </div>
+                            <div class="us__name">МРТ</div>
+                            <p class="us__text">
+                                Магнитно-резонансная томография для детального визуального анализа внутренних структур
+                                организма.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-3.svg" alt="">
+                            </div>
+                            <div class="us__name">УЗИ</div>
+                            <p class="us__text">
+                                Ультразвуковое обследование для неинвазивной диагностики состояния внутренних органов и систем.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-4.svg" alt="">
+                            </div>
+                            <div class="us__name">ЭНМГ</div>
+                            <p class="us__text">
+                                Электронейромиография — исследование функционального состояния мышц и нервной проводимости.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-5.svg" alt="">
+                            </div>
+                            <div class="us__name">ЭЭГ</div>
+                            <p class="us__text">
+                                Электроэнцефалография для оценки электрической активности головного мозга.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-6.svg" alt="">
+                            </div>
+                            <div class="us__name">Маммография</div>
+                            <p class="us__text">
+                                Рентгенологическое обследование молочных желёз для ранней диагностики патологий.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-7.svg" alt="">
+                            </div>
+                            <div class="us__name">Цифровая рентгенография</div>
+                            <p class="us__text">
+                                Современная рентгено-диагностика с высоким качеством изображений и минимальной лучевой
+                                нагрузкой.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-8.svg" alt="">
+                            </div>
+                            <div class="us__name">Консультации врачей</div>
+                            <p class="us__text">
+                                Приём и профессиональные рекомендации профильных специалистов в соответствии с клиническим запросом.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-9.svg" alt="">
+                            </div>
+                            <div class="us__name">Анализы</div>
+                            <p class="us__text">
+                                Комплексная лабораторная диагностика для выявления изменений в функционировании организма.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-10.svg" alt="">
+                            </div>
+                            <div class="us__name">ЭКГ</div>
+                            <p class="us__text">
+                                Электрокардиография для оценки сердечного ритма и диагностики патологий сердца.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-11.svg" alt="">
+                            </div>
+                            <div class="us__name">АД мониторирование</div>
+                            <p class="us__text">
+                                Суточное мониторирование артериального давления для точного контроля гипертонической болезни.
+                            </p>
+                        </div>
+                        <div class="us__item">
+                            <div class="us__image">
+                                <img src="./images/services/service-12.svg" alt="">
+                            </div>
+                            <div class="us__name">Денситометрия</div>
+                            <p class="us__text">
+                                Метод измерения плотности костной ткани для диагностики остеопороза и нарушений
+                                кальциевого обмена.
+                            </p>
+                        </div>
+                    </div>
+                    <p class="us__subtext">Прайс-лист временно находится в процессе редактирования, обратитесь за
+                        информацией к администраторам</p>
+                </div>
+            </section>
+            <section class="book">
+                <div class="book__container _container">
+                    <h2 class="book__title split">Забота о вас в каждой детали</h2>
+                    <p class="book__text split">
+                        В наших медицинских заведениях широкий спектр услуг: от СКТ, МРТ и анализов до ЭНМГ, УЗИ,
+                        консультаций врачей и комплексного лечения. Мы создали пространство, где комфорт, точность и забота
+                        - на первом месте.
+                    </p>
+                    <div class="book__button show-popup">
+                        <a href="" class="book__button-link">Записаться на приём</a>
+                    </div>
+                </div>
+            </section>
+            <section class="about">
+                <div class="about__container _container">
+                    <h2 class="about__title split">О нас</h2>
+                    <div class="line"></div>
+                    <div class="about__content">
+                        <div class="about__image">
+                            <div class="about__decor1">
+                                <img src="./images/decor/decor-1.png" alt="">
+                            </div>
+                            <div class="about__decor2">
+                                <img src="./images/decor/decor-2.png" alt="">
+                            </div>
+                            <img src="./images/cab.png" alt="">
+                        </div>
+                        <div class="about__info">
+                            <div class="about__text split">Цель нашей работы</div>
+                            <p class="about__subtext">
+                                Это здоровье наших пациентов, безопасность и качество медицинских услуг.
+                                Сегодня в стенах "Prime Clinic" можно получить широкий спектр консультативных,
+                                диагностических и лечебных услуг.
+                                Постоянно развиваясь, мы инвестируем в повышение квалификации врачей, в качественное медицинское
+                                оборудование, которое на практике доказало
+                                свою надёжность и стабильность в работе,
+                                совершенствуем сервис и ищем новые, современные решения, которые делают наши услуги ещё более
+                                комфортными и доступными.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="gallery">
+                <div class="gallery__container _container">
+                    <div class="gallery__content">
+                        <div class="gallery__item">
+                            <img src="./images/gallery/gallery-1.png" alt="">
+                        </div>
+                        <div class="gallery__item">
+                            <img src="./images/gallery/gallery-2.png" alt="">
+                        </div>
+                        <div class="gallery__item item-big">
+                            <img src="./images/gallery/gallery-3.png" alt="">
+                        </div>
+                        <div class="gallery__item item-hor">
+                            <img src="./images/gallery/gallery-4.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team">
+                <div class="team__container _container">
+                    <h2 class="team__title split">Наша <span class="blue">команда</span></h2>
+                    <div class="line"></div>
+                    <div class="team__content">
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Пехов Роман Васильевич</div>
+                            <p class="team__text">Главный врач / Терапевт</p>
+                            <p class="team__text">Донецкий медицинский университет</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Крайняя Юлия Викторовна</div>
+                            <p class="team__text">Семейный врач, врач-невропатолог</p>
+                            <p class="team__text">Луганский государственный медицинский университет</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Трикутько Александр Викторович</div>
+                            <p class="team__text">Врач общей практики-семейный врач, военный
+                                врач</p>
+                            <p class="team__text">Харьковский национальный медицинский университет</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Онищук Андрей Сергеевич</div>
+                            <p class="team__text">Врач общей практики-семейный врач</p>
+                            <p class="team__text">Винницкий национальный медицинский университет им. Н.И. Пирогова</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Запорожец Ольга Васильевна</div>
+                            <p class="team__text">Врач-кардиолог высшей категории</p>
+                            <p class="team__text">Днепропетровская государственная медицинская академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Кочерга Сергей Владимирович</div>
+                            <p class="team__text">Врач-невропатолог высшей категории</p>
+                            <p class="team__text">Одесский медицинский институт</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Дейнека Наталия Анатольевна</div>
+                            <p class="team__text">Врач-невропатолог высшей категории</p>
+                            <p class="team__text">Украинская медицинская стоматологическая академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Федунишин Роман Николаевич</div>
+                            <p class="team__text">Врач-онкохирург, маммолог</p>
+                            <p class="team__text">Ивано-Франковская государственная медицинская академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Старостенко Сергей Александрович</div>
+                            <p class="team__text">Врач УЗИ высшей категории, военный врач</p>
+                            <p class="team__text">Ивано-Франковская государственная медицинская академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Потапов Максим Александрович</div>
+                            <p class="team__text">Врач УЗИ</p>
+                            <p class="team__text">Днепропетровская государственная медицинская академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Михальский Андрей Васильевич</div>
+                            <p class="team__text">Врач-рентгенолог</p>
+                            <p class="team__text">Украинская медицинская стоматологическая академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Уралёв Александр Андреевич</div>
+                            <p class="team__text">Врач-рентгенолог</p>
+                            <p class="team__text">Винницкий национальный медицинский университет им. Н.И. Пирогова</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Боднауи Ахмед Амин</div>
+                            <p class="team__text">Врач ортопед - травматолог, хирург, вертебролог</p>
+                            <p class="team__text">Харьковский национальный медицинский университет</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Сметана Галина Алексеевна</div>
+                            <p class="team__text">Детский невролог</p>
+                            <p class="team__text">Днепропетровская государственная медицинская академия</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Супрун Лариса Александровна</div>
+                            <p class="team__text">Старшая медицинская сестра</p>
+                            <p class="team__text">Запорожское медицинское училище</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Решетник Ирина Сергеевна</div>
+                            <p class="team__text">Старшая медицинская сестра, рентгенолаборант</p>
+                            <p class="team__text">Кировоградский медицинский колледж</p>
+                        </div>
+                        <div class="team__item">
+                            <div class="team__image"></div>
+                            <div class="team__name split">Коваленко Надежда Викторовна</div>
+                            <p class="team__text">Физический терапевт</p>
+                            <p class="team__text">Днепровский государственный медицинский университет</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contacts">
+                <div class="contacts__container _container">
+                    <h2 class="contacts__title split">Адреса локаций</h2>
+                    <div class="contacts__content">
+                        <div class="contacts__info">
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Адрес</div>
+                                <a href="https://maps.app.goo.gl/FrxRTqY5SsAXbWYE8?g_st=it" class="item-contacts__text">
+                                    Кировоградская обл., г. Кропивницкий ул. Ялтинская,
+                                    1 (территория областного онкоцентра)
+                                </a>
+                            </div>
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Адрес</div>
+                                <a href="https://maps.app.goo.gl/RnaBb96CL6M7SF5x8?g_st=it" class="item-contacts__text">
+                                    г. Кропивницкий. ул. Героев-земляков, 56 Д (территория городской больницы скорой
+                                    медицинской помощи)
+                                </a>
+                            </div>
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Адрес</div>
+                                <a href="https://maps.app.goo.gl/SqDFDXG9h4jV89mz9?g_st=it" class="item-contacts__text">
+                                    г. Кропивницкий. ул. Гоголя 140 А (территория областной детской больницы)
+                                </a>
+                            </div>
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Время работы в будни</div>
+                                <p class="item-contacts__text">08:00-18:00</p>
+                            </div>
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Суббота:</div>
+                                <p class="item-contacts__text">09.00-15.00</p>
+                            </div>
+                            <p class="contacts__subtext">Prime Clinic 2025 © Все права защищены</p>
+                        </div>
+                        <div class="contacts__map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2641.548206654749!2d32.2612598!3d48.541889399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d05d2296c48ef9%3A0xdbee2d191a24c857!2z0KbQtdC90YLRgCDQnNCg0KIu!5e0!3m2!1sru!2sru!4v1751872360929!5m2!1sru!2sru"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contacts__about">
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Телефон</div>
+                                <div class="item-contacts__phones">
+                                    <div class="item-contacts__phone-number">
+                                        <p class="item-contacts__text">+38095</p>
+                                        <p class="item-contacts__text">+38096</p>
+                                    </div>
+                                    <div class="item-contacts__number">527 56 75</div>
+                                </div>
+                            </div>
+                            <div class="contacts__item item-contacts">
+                                <div class="item-contacts__name">Email</div>
+                                <p class="item-contacts__text">mrtelit@ukr.net</p>
+                            </div>
+                            <div class="contacts__links">
+                                <a href="" class="contacts__link">Политика конфиденциальности</a>
+                                <a href="" class="contacts__link">Договор оферты</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.0/anime.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/animations.js"></script>
+    <script src="./js/popup.js"></script>
+    <script src="./js/navigation.js"></script>
+    <script src="./js/slider.js"></script>
+    <script src="./js/menu.js"></script>
+</body>
+
+</html>
